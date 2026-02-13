@@ -1,0 +1,3 @@
+ID: 101, Name: Maha, Dept: CSE, Marks: 88
+ID: 102, Name: Vedha, Dept: IT, Marks: 82
+ID: 103, Name: Sai, Dept: ECE, Marks: 91
